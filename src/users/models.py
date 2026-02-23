@@ -16,3 +16,7 @@ class UserModel(Base):
 
     email: Mapped[str] = mapped_column(String)
 
+
+
+
+
